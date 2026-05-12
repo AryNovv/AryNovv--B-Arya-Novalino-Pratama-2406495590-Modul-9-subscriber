@@ -22,6 +22,9 @@ impl MessageHandler<UserCreatedEventMessage> for UserCreatedHandler {
         println!("In 2406495590 Computer [129500004y]. Message received: {:?}", message);
         Ok(())
     }
+    fn get_handler_action(&self) -> String {
+        panic!() 
+    }
 }
 
 fn main() {
